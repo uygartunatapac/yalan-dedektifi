@@ -310,7 +310,7 @@ Data collection:
 ## 📞 İLETİŞİM HATIRLATMASI
 
 Mağaza formlarında geçecek e-mail adresi:
-- Şu an `destek@yalandedektifi.com` (privacy-policy.html'de)
+- Şu an `uygartunatapac@gmail.com` (privacy-policy.html'de)
 - **GERÇEK bir email kullanın** (gmail/outlook olabilir, kullanıcı oradan iletişime geçecek)
 - Apple/Google "support email" alanına girilecek
 
